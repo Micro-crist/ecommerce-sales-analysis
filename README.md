@@ -1,2 +1,2 @@
 # ecommerce-sales-analysis
-Little Proyek for the end of the Year
+Little Project for the end of the Year
